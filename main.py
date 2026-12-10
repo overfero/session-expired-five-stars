@@ -5,8 +5,9 @@ from pathlib import Path
 LINE = (
     "Your session expired 40 minutes ago. "
     "You kept typing. "
-    "We put it on the fridge. "
-    "Five stars."
+    "We read it twice. "
+    "Five stars. "
+    "We're publishing it."
 )
 
 def main() -> None:

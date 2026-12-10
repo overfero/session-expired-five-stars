@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/overfero/session-expired-five-stars/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/overfero/session-expired-five-stars/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A one-line rewrite of the expired-session notice: the site let you keep typing for 40 more minutes, put the lost draft on the fridge like a child’s drawing, and rated it five stars instead of saving it.
+A one-line rewrite of the expired-session notice: the site let you keep typing for 40 more minutes, read the lost draft twice, rated it five stars, and is publishing it instead of saving it.
 
 ## The line
 
-> Your session expired 40 minutes ago. You kept typing. We put it on the fridge. Five stars.
+> Your session expired 40 minutes ago. You kept typing. We read it twice. Five stars. We’re publishing it.
 
 ## Run it
 
