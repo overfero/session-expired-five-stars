@@ -5,7 +5,7 @@ from pathlib import Path
 LINE = (
     "Your session expired 40 minutes ago. "
     "You kept typing. "
-    "We read every word. "
+    "We put it on the fridge. "
     "Five stars."
 )
 
